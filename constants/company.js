@@ -23,9 +23,9 @@ export const company = {
     phone: '+91 89801 16179',
     phoneHref: '+918980116179',
     whatsappHref: '918980116179',
-    email: 'info@monaindustry.com',
-    salesEmail: 'sales@monaindustry.com',
-    careersEmail: 'careers@monaindustry.com',
+    email: 'salesmona21@gmail.com',
+    salesEmail: 'salesmona21@gmail.com',
+    careersEmail: 'salesmona21@gmail.com',
     hours: 'Monday – Saturday, 9:00 AM – 6:30 PM IST',
     // Replace with the actual registration numbers before publishing.
     gstin: 'GSTIN to be updated',

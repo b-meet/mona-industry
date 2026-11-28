@@ -30,15 +30,9 @@ const contactPoints = [
     },
     {
         icon: Mail,
-        label: 'General enquiries',
+        label: 'Email (enquiries & quotations)',
         value: company.email,
         href: `mailto:${company.email}`,
-    },
-    {
-        icon: Building2,
-        label: 'Sales & quotations',
-        value: company.salesEmail,
-        href: `mailto:${company.salesEmail}`,
     },
     {
         icon: Clock,
